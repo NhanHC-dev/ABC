@@ -1,0 +1,18 @@
+# Flutter / Dart
+build/
+.dart_tool/
+.packages
+pubspec.lock
+
+# iOS
+ios/Pods/
+
+# Android
+android/.gradle/
+*.zip
+build/
+.dart_tool/
+.packages
+pubspec.lock
+ios/Pods/
+android/.gradle/

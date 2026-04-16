@@ -1,0 +1,487 @@
+2021-10-29T21:44:51.070+0700 [DEBUG] [org.gradle.launcher.daemon.bootstrap.DaemonMain] Assuming the daemon was started with following jvm opts: [--add-opens, java.base/java.util=ALL-UNNAMED, --add-opens, java.base/java.lang=ALL-UNNAMED, --add-opens, java.base/java.lang.invoke=ALL-UNNAMED, --add-opens, java.base/java.util=ALL-UNNAMED, --add-opens, java.prefs/java.util.prefs=ALL-UNNAMED, --add-opens, java.prefs/java.util.prefs=ALL-UNNAMED, --add-opens, java.base/java.nio.charset=ALL-UNNAMED, --add-opens, java.base/java.net=ALL-UNNAMED, --add-opens, java.base/java.util.concurrent.atomic=ALL-UNNAMED, -Xmx1536m, -Dfile.encoding=UTF-8, -Duser.country=VN, -Duser.language=en, -Duser.variant]
+2021-10-29T21:44:51.134+0700 [INFO] [org.gradle.launcher.daemon.server.Daemon] start() called on daemon - DefaultDaemonContext[uid=a515dad0-aaa9-48e1-bcee-1714eab19108,javaHome=/Applications/Android Studio.app/Contents/jre/Contents/Home,daemonRegistryDir=/Users/hcn/Documents/Instagram_Android-master/daemon,pid=11869,idleTimeout=10800000,priority=NORMAL,daemonOpts=--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.base/java.lang=ALL-UNNAMED,--add-opens,java.base/java.lang.invoke=ALL-UNNAMED,--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.base/java.nio.charset=ALL-UNNAMED,--add-opens,java.base/java.net=ALL-UNNAMED,--add-opens,java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx1536m,-Dfile.encoding=UTF-8,-Duser.country=VN,-Duser.language=en,-Duser.variant]
+2021-10-29T21:44:51.149+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface utun6
+2021-10-29T21:44:51.149+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2021-10-29T21:44:51.149+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:f435:1747:b1ce:69d%utun6
+2021-10-29T21:44:51.149+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface utun5
+2021-10-29T21:44:51.150+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2021-10-29T21:44:51.151+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:2d2e:4daa:ff87:103a%utun5
+2021-10-29T21:44:51.151+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface utun4
+2021-10-29T21:44:51.151+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2021-10-29T21:44:51.151+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:72e3:7d40:3210:8ebc%utun4
+2021-10-29T21:44:51.151+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface utun3
+2021-10-29T21:44:51.151+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2021-10-29T21:44:51.151+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:9467:d1ad:6c3c:95db%utun3
+2021-10-29T21:44:51.151+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface utun2
+2021-10-29T21:44:51.151+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2021-10-29T21:44:51.152+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:ce81:b1c:bd2c:69e%utun2
+2021-10-29T21:44:51.152+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface utun1
+2021-10-29T21:44:51.152+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2021-10-29T21:44:51.152+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:443a:b14f:3d2c:37fc%utun1
+2021-10-29T21:44:51.152+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface utun0
+2021-10-29T21:44:51.152+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2021-10-29T21:44:51.152+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:3897:a7a8:3c58:7f22%utun0
+2021-10-29T21:44:51.152+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface llw0
+2021-10-29T21:44:51.152+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2021-10-29T21:44:51.152+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:981c:7aff:fe13:8db6%llw0
+2021-10-29T21:44:51.152+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface awdl0
+2021-10-29T21:44:51.152+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2021-10-29T21:44:51.153+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:981c:7aff:fe13:8db6%awdl0
+2021-10-29T21:44:51.153+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface anpi0
+2021-10-29T21:44:51.153+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2021-10-29T21:44:51.153+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:580a:61ff:fed5:3687%anpi0
+2021-10-29T21:44:51.153+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface anpi1
+2021-10-29T21:44:51.153+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2021-10-29T21:44:51.153+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:580a:61ff:fed5:3688%anpi1
+2021-10-29T21:44:51.153+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface en0
+2021-10-29T21:44:51.153+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2021-10-29T21:44:51.153+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:83d:993e:7367:b3fe%en0
+2021-10-29T21:44:51.153+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /192.168.1.56
+2021-10-29T21:44:51.153+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface lo0
+2021-10-29T21:44:51.153+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? true
+2021-10-29T21:44:51.154+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Ignoring remote address on loopback interface /fe80:0:0:0:0:0:0:1%lo0
+2021-10-29T21:44:51.154+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding loopback address /0:0:0:0:0:0:0:1%lo0
+2021-10-29T21:44:51.154+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding loopback address /127.0.0.1
+2021-10-29T21:44:51.155+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Listening on [086379b6-4fa5-46cf-8c62-779930dc4504 port:53683, addresses:[localhost/127.0.0.1]].
+2021-10-29T21:44:51.160+0700 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] Daemon starting at: Fri Oct 29 21:44:51 ICT 2021, with address: [086379b6-4fa5-46cf-8c62-779930dc4504 port:53683, addresses:[localhost/127.0.0.1]]
+2021-10-29T21:44:51.160+0700 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Advertising the daemon address to the clients: [086379b6-4fa5-46cf-8c62-779930dc4504 port:53683, addresses:[localhost/127.0.0.1]]
+2021-10-29T21:44:51.160+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Advertised daemon context: DefaultDaemonContext[uid=a515dad0-aaa9-48e1-bcee-1714eab19108,javaHome=/Applications/Android Studio.app/Contents/jre/Contents/Home,daemonRegistryDir=/Users/hcn/Documents/Instagram_Android-master/daemon,pid=11869,idleTimeout=10800000,priority=NORMAL,daemonOpts=--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.base/java.lang=ALL-UNNAMED,--add-opens,java.base/java.lang.invoke=ALL-UNNAMED,--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.base/java.nio.charset=ALL-UNNAMED,--add-opens,java.base/java.net=ALL-UNNAMED,--add-opens,java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx1536m,-Dfile.encoding=UTF-8,-Duser.country=VN,-Duser.language=en,-Duser.variant]
+2021-10-29T21:44:51.160+0700 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Storing daemon address: [086379b6-4fa5-46cf-8c62-779930dc4504 port:53683, addresses:[localhost/127.0.0.1]], context: DefaultDaemonContext[uid=a515dad0-aaa9-48e1-bcee-1714eab19108,javaHome=/Applications/Android Studio.app/Contents/jre/Contents/Home,daemonRegistryDir=/Users/hcn/Documents/Instagram_Android-master/daemon,pid=11869,idleTimeout=10800000,priority=NORMAL,daemonOpts=--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.base/java.lang=ALL-UNNAMED,--add-opens,java.base/java.lang.invoke=ALL-UNNAMED,--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.base/java.nio.charset=ALL-UNNAMED,--add-opens,java.base/java.net=ALL-UNNAMED,--add-opens,java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx1536m,-Dfile.encoding=UTF-8,-Duser.country=VN,-Duser.language=en,-Duser.variant]
+2021-10-29T21:44:51.164+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2021-10-29T21:44:51.165+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:44:51.167+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:44:51.167+0700 [LIFECYCLE] [org.gradle.launcher.daemon.server.Daemon] Daemon server started.
+2021-10-29T21:44:51.168+0700 [DEBUG] [org.gradle.launcher.daemon.bootstrap.DaemonStartupCommunication] Completed writing the daemon greeting. Closing streams...
+2021-10-29T21:44:51.169+0700 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] stopOnExpiration() called on daemon
+2021-10-29T21:44:51.170+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Accepted connection from /127.0.0.1:53684 to /127.0.0.1:53683.
+2021-10-29T21:44:51.170+0700 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] awaitExpiration() called on daemon
+2021-10-29T21:44:51.171+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2021-10-29T21:44:51.198+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 19: received class org.gradle.launcher.daemon.protocol.Build
+2021-10-29T21:44:51.198+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 19: Received non-IO message from client: Build{id=883f983b-4c0f-4528-8a44-7cb8a5147f8e, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main}
+2021-10-29T21:44:51.199+0700 [INFO] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received command: Build{id=883f983b-4c0f-4528-8a44-7cb8a5147f8e, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main}.
+2021-10-29T21:44:51.199+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Starting executing command: Build{id=883f983b-4c0f-4528-8a44-7cb8a5147f8e, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main} with connection: socket connection from /127.0.0.1:53683 to /127.0.0.1:53684.
+2021-10-29T21:44:51.200+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: started DaemonCommandExecution[command = Build{id=883f983b-4c0f-4528-8a44-7cb8a5147f8e, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:53683 to /127.0.0.1:53684] after 0.0 minutes of idle
+2021-10-29T21:44:51.200+0700 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as busy, address: [086379b6-4fa5-46cf-8c62-779930dc4504 port:53683, addresses:[localhost/127.0.0.1]]
+2021-10-29T21:44:51.200+0700 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [086379b6-4fa5-46cf-8c62-779930dc4504 port:53683, addresses:[localhost/127.0.0.1]]
+2021-10-29T21:44:51.201+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2021-10-29T21:44:51.201+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:44:51.201+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:44:51.201+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2021-10-29T21:44:51.201+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2021-10-29T21:44:51.202+0700 [INFO] [org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy] Daemon is about to start building Build{id=883f983b-4c0f-4528-8a44-7cb8a5147f8e, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main}. Dispatching build started information...
+2021-10-29T21:44:51.202+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 21: dispatching org.gradle.launcher.daemon.protocol.BuildStarted@62f71682
+2021-10-29T21:44:51.203+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 19: received class org.gradle.launcher.daemon.protocol.CloseInput
+2021-10-29T21:44:51.203+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 19: Received IO message from client: org.gradle.launcher.daemon.protocol.CloseInput@656321bc
+2021-10-29T21:44:51.203+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.EstablishBuildEnvironment] Configuring env variables: [PATH, __CFBundleIdentifier, SHELL, OLDPWD, USER, COMMAND_MODE, TMPDIR, SSH_AUTH_SOCK, XPC_FLAGS, VERSIONER_PYTHON_VERSION, __CF_USER_TEXT_ENCODING, LOGNAME, LC_CTYPE, XPC_SERVICE_NAME, HOME]
+2021-10-29T21:44:51.205+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.LogToClient] About to start relaying all logs to the client via the connection.
+2021-10-29T21:44:51.205+0700 [INFO] [org.gradle.launcher.daemon.server.exec.LogToClient] The client will now receive all logging from the daemon (pid: 11869). The daemon log file: /Users/hcn/Documents/Instagram_Android-master/daemon/7.0.2/daemon-11869.out.log
+2021-10-29T21:44:51.206+0700 [INFO] [org.gradle.launcher.daemon.server.exec.LogAndCheckHealth] Starting build in new daemon [memory: 1.5 GiB]
+2021-10-29T21:44:51.207+0700 [INFO] [org.gradle.launcher.daemon.server.exec.ForwardClientInput] Closing daemon's stdin at end of input.
+2021-10-29T21:44:51.207+0700 [INFO] [org.gradle.launcher.daemon.server.exec.ForwardClientInput] The daemon will no longer process any standard input.
+2021-10-29T21:44:51.209+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has started executing the build.
+2021-10-29T21:44:51.209+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=a515dad0-aaa9-48e1-bcee-1714eab19108,javaHome=/Applications/Android Studio.app/Contents/jre/Contents/Home,daemonRegistryDir=/Users/hcn/Documents/Instagram_Android-master/daemon,pid=11869,idleTimeout=10800000,priority=NORMAL,daemonOpts=--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.base/java.lang=ALL-UNNAMED,--add-opens,java.base/java.lang.invoke=ALL-UNNAMED,--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.base/java.nio.charset=ALL-UNNAMED,--add-opens,java.base/java.net=ALL-UNNAMED,--add-opens,java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx1536m,-Dfile.encoding=UTF-8,-Duser.country=VN,-Duser.language=en,-Duser.variant]
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /Users/hcn/Documents/NhanHC/chatapp_android-main/app/src/main/java/fpt/edu/chatapp/Fragments/ProfileFragment.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 8.0.
+Use '--warning-mode all' to show the individual deprecation warnings.
+See https://docs.gradle.org/7.0.2/userguide/command_line_interface.html#sec:command_line_warnings
+
+BUILD SUCCESSFUL in 19s
+26 actionable tasks: 26 executed
+2021-10-29T21:45:10.579+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has finished executing the build.
+2021-10-29T21:45:10.581+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2021-10-29T21:45:10.581+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: finished waiting for DaemonCommandExecution[command = Build{id=883f983b-4c0f-4528-8a44-7cb8a5147f8e, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:53683 to /127.0.0.1:53684]. Result org.gradle.launcher.daemon.server.DaemonStateCoordinator@44f274b3 with state Busy
+2021-10-29T21:45:10.581+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: completed DaemonCommandExecution[command = Build{id=883f983b-4c0f-4528-8a44-7cb8a5147f8e, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:53683 to /127.0.0.1:53684]
+2021-10-29T21:45:10.581+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2021-10-29T21:45:10.582+0700 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as idle, address: [086379b6-4fa5-46cf-8c62-779930dc4504 port:53683, addresses:[localhost/127.0.0.1]]
+2021-10-29T21:45:10.582+0700 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [086379b6-4fa5-46cf-8c62-779930dc4504 port:53683, addresses:[localhost/127.0.0.1]]
+2021-10-29T21:45:10.582+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2021-10-29T21:45:10.582+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:45:10.583+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:45:10.583+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2021-10-29T21:45:10.583+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.ReturnResult] Daemon is dispatching the build result: Success[value=org.gradle.launcher.exec.BuildActionResult@5305135d]
+2021-10-29T21:45:10.583+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 18: dispatching Success[value=org.gradle.launcher.exec.BuildActionResult@5305135d]
+2021-10-29T21:45:10.584+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Finishing executing command: Build{id=883f983b-4c0f-4528-8a44-7cb8a5147f8e, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main}
+2021-10-29T21:45:10.584+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 19: received class org.gradle.launcher.daemon.protocol.Finished
+2021-10-29T21:45:10.585+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 19: Received non-IO message from client: org.gradle.launcher.daemon.protocol.Finished@67280e9b
+2021-10-29T21:45:10.585+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received finished message: org.gradle.launcher.daemon.protocol.Finished@67280e9b
+2021-10-29T21:45:10.585+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.SocketConnection] Discarding EOFException: java.io.EOFException
+2021-10-29T21:45:10.585+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 19: received null
+2021-10-29T21:45:10.585+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 19: Received end-of-input from client.
+2021-10-29T21:45:10.585+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 18: stopping connection
+2021-10-29T21:45:10.588+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 18: stopping connection
+2021-10-29T21:45:11.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:45:11.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:45:11.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:45:11.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:45:11.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:45:11.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:45:20.487+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Accepted connection from /127.0.0.1:53698 to /127.0.0.1:53683.
+2021-10-29T21:45:20.489+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 110: received class org.gradle.launcher.daemon.protocol.Build
+2021-10-29T21:45:20.489+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 110: Received non-IO message from client: Build{id=60ec4baf-41de-4996-9f14-f523703e3ce2, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main}
+2021-10-29T21:45:20.489+0700 [INFO] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received command: Build{id=60ec4baf-41de-4996-9f14-f523703e3ce2, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main}.
+2021-10-29T21:45:20.490+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Starting executing command: Build{id=60ec4baf-41de-4996-9f14-f523703e3ce2, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main} with connection: socket connection from /127.0.0.1:53683 to /127.0.0.1:53698.
+2021-10-29T21:45:20.490+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: started DaemonCommandExecution[command = Build{id=60ec4baf-41de-4996-9f14-f523703e3ce2, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:53683 to /127.0.0.1:53698] after 0.0 minutes of idle
+2021-10-29T21:45:20.490+0700 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as busy, address: [086379b6-4fa5-46cf-8c62-779930dc4504 port:53683, addresses:[localhost/127.0.0.1]]
+2021-10-29T21:45:20.490+0700 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [086379b6-4fa5-46cf-8c62-779930dc4504 port:53683, addresses:[localhost/127.0.0.1]]
+2021-10-29T21:45:20.490+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2021-10-29T21:45:20.491+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:45:20.491+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:45:20.491+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2021-10-29T21:45:20.491+0700 [INFO] [org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy] Daemon is about to start building Build{id=60ec4baf-41de-4996-9f14-f523703e3ce2, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main}. Dispatching build started information...
+2021-10-29T21:45:20.491+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 21: dispatching org.gradle.launcher.daemon.protocol.BuildStarted@1e240b58
+2021-10-29T21:45:20.492+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2021-10-29T21:45:20.492+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.EstablishBuildEnvironment] Configuring env variables: [PATH, __CFBundleIdentifier, SHELL, OLDPWD, USER, COMMAND_MODE, TMPDIR, SSH_AUTH_SOCK, XPC_FLAGS, VERSIONER_PYTHON_VERSION, __CF_USER_TEXT_ENCODING, LOGNAME, LC_CTYPE, XPC_SERVICE_NAME, HOME]
+2021-10-29T21:45:20.492+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.LogToClient] About to start relaying all logs to the client via the connection.
+2021-10-29T21:45:20.492+0700 [INFO] [org.gradle.launcher.daemon.server.exec.LogToClient] The client will now receive all logging from the daemon (pid: 11869). The daemon log file: /Users/hcn/Documents/Instagram_Android-master/daemon/7.0.2/daemon-11869.out.log
+2021-10-29T21:45:20.492+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 110: received class org.gradle.launcher.daemon.protocol.CloseInput
+2021-10-29T21:45:20.492+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 110: Received IO message from client: org.gradle.launcher.daemon.protocol.CloseInput@2cc972f
+2021-10-29T21:45:20.493+0700 [INFO] [org.gradle.launcher.daemon.server.exec.LogAndCheckHealth] Starting 2nd build in daemon [uptime: 29.406 secs, performance: 97%]
+2021-10-29T21:45:20.493+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has started executing the build.
+2021-10-29T21:45:20.493+0700 [INFO] [org.gradle.launcher.daemon.server.exec.ForwardClientInput] Closing daemon's stdin at end of input.
+2021-10-29T21:45:20.493+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=a515dad0-aaa9-48e1-bcee-1714eab19108,javaHome=/Applications/Android Studio.app/Contents/jre/Contents/Home,daemonRegistryDir=/Users/hcn/Documents/Instagram_Android-master/daemon,pid=11869,idleTimeout=10800000,priority=NORMAL,daemonOpts=--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.base/java.lang=ALL-UNNAMED,--add-opens,java.base/java.lang.invoke=ALL-UNNAMED,--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.base/java.nio.charset=ALL-UNNAMED,--add-opens,java.base/java.net=ALL-UNNAMED,--add-opens,java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx1536m,-Dfile.encoding=UTF-8,-Duser.country=VN,-Duser.language=en,-Duser.variant]
+2021-10-29T21:45:20.493+0700 [INFO] [org.gradle.launcher.daemon.server.exec.ForwardClientInput] The daemon will no longer process any standard input.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 8.0.
+Use '--warning-mode all' to show the individual deprecation warnings.
+See https://docs.gradle.org/7.0.2/userguide/command_line_interface.html#sec:command_line_warnings
+
+BUILD SUCCESSFUL in 5s
+28 actionable tasks: 11 executed, 17 up-to-date
+2021-10-29T21:45:26.168+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has finished executing the build.
+2021-10-29T21:45:26.177+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: finished waiting for DaemonCommandExecution[command = Build{id=60ec4baf-41de-4996-9f14-f523703e3ce2, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:53683 to /127.0.0.1:53698]. Result org.gradle.launcher.daemon.server.DaemonStateCoordinator@44f274b3 with state Busy
+2021-10-29T21:45:26.177+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: completed DaemonCommandExecution[command = Build{id=60ec4baf-41de-4996-9f14-f523703e3ce2, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:53683 to /127.0.0.1:53698]
+2021-10-29T21:45:26.177+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2021-10-29T21:45:26.177+0700 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as idle, address: [086379b6-4fa5-46cf-8c62-779930dc4504 port:53683, addresses:[localhost/127.0.0.1]]
+2021-10-29T21:45:26.177+0700 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [086379b6-4fa5-46cf-8c62-779930dc4504 port:53683, addresses:[localhost/127.0.0.1]]
+2021-10-29T21:45:26.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2021-10-29T21:45:26.178+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:45:26.178+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:45:26.178+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.ReturnResult] Daemon is dispatching the build result: Success[value=org.gradle.launcher.exec.BuildActionResult@649fc188]
+2021-10-29T21:45:26.178+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 18: dispatching Success[value=org.gradle.launcher.exec.BuildActionResult@649fc188]
+2021-10-29T21:45:26.178+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2021-10-29T21:45:26.179+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Finishing executing command: Build{id=60ec4baf-41de-4996-9f14-f523703e3ce2, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main}
+2021-10-29T21:45:26.179+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 110: received class org.gradle.launcher.daemon.protocol.Finished
+2021-10-29T21:45:26.179+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 110: Received non-IO message from client: org.gradle.launcher.daemon.protocol.Finished@c0b7906
+2021-10-29T21:45:26.179+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.SocketConnection] Discarding EOFException: java.io.EOFException
+2021-10-29T21:45:26.179+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 110: received null
+2021-10-29T21:45:26.179+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 110: Received end-of-input from client.
+2021-10-29T21:45:26.179+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received finished message: org.gradle.launcher.daemon.protocol.Finished@c0b7906
+2021-10-29T21:45:26.179+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 18: stopping connection
+2021-10-29T21:45:26.180+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 18: stopping connection
+2021-10-29T21:45:31.174+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:45:31.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:45:31.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:45:31.179+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:45:31.179+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:45:31.179+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:45:39.882+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Accepted connection from /127.0.0.1:53724 to /127.0.0.1:53683.
+2021-10-29T21:45:39.885+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 162: received class org.gradle.launcher.daemon.protocol.Build
+2021-10-29T21:45:39.885+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 162: Received non-IO message from client: Build{id=9d01a451-ddeb-4c4e-aed9-896fda735701, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main}
+2021-10-29T21:45:39.885+0700 [INFO] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received command: Build{id=9d01a451-ddeb-4c4e-aed9-896fda735701, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main}.
+2021-10-29T21:45:39.885+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Starting executing command: Build{id=9d01a451-ddeb-4c4e-aed9-896fda735701, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main} with connection: socket connection from /127.0.0.1:53683 to /127.0.0.1:53724.
+2021-10-29T21:45:39.885+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: started DaemonCommandExecution[command = Build{id=9d01a451-ddeb-4c4e-aed9-896fda735701, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:53683 to /127.0.0.1:53724] after 0.0 minutes of idle
+2021-10-29T21:45:39.885+0700 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as busy, address: [086379b6-4fa5-46cf-8c62-779930dc4504 port:53683, addresses:[localhost/127.0.0.1]]
+2021-10-29T21:45:39.885+0700 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [086379b6-4fa5-46cf-8c62-779930dc4504 port:53683, addresses:[localhost/127.0.0.1]]
+2021-10-29T21:45:39.886+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2021-10-29T21:45:39.886+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:45:39.886+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:45:39.887+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2021-10-29T21:45:39.887+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2021-10-29T21:45:39.887+0700 [INFO] [org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy] Daemon is about to start building Build{id=9d01a451-ddeb-4c4e-aed9-896fda735701, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main}. Dispatching build started information...
+2021-10-29T21:45:39.887+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 21: dispatching org.gradle.launcher.daemon.protocol.BuildStarted@5b6abe05
+2021-10-29T21:45:39.888+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.EstablishBuildEnvironment] Configuring env variables: [PATH, __CFBundleIdentifier, SHELL, OLDPWD, USER, COMMAND_MODE, TMPDIR, SSH_AUTH_SOCK, XPC_FLAGS, VERSIONER_PYTHON_VERSION, __CF_USER_TEXT_ENCODING, LOGNAME, LC_CTYPE, XPC_SERVICE_NAME, HOME]
+2021-10-29T21:45:39.888+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 162: received class org.gradle.launcher.daemon.protocol.CloseInput
+2021-10-29T21:45:39.888+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 162: Received IO message from client: org.gradle.launcher.daemon.protocol.CloseInput@6fe4fcf2
+2021-10-29T21:45:39.888+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.LogToClient] About to start relaying all logs to the client via the connection.
+2021-10-29T21:45:39.888+0700 [INFO] [org.gradle.launcher.daemon.server.exec.LogToClient] The client will now receive all logging from the daemon (pid: 11869). The daemon log file: /Users/hcn/Documents/Instagram_Android-master/daemon/7.0.2/daemon-11869.out.log
+2021-10-29T21:45:39.889+0700 [INFO] [org.gradle.launcher.daemon.server.exec.LogAndCheckHealth] Starting 3rd build in daemon [uptime: 48.801 secs, performance: 97%]
+2021-10-29T21:45:39.889+0700 [INFO] [org.gradle.launcher.daemon.server.exec.ForwardClientInput] Closing daemon's stdin at end of input.
+2021-10-29T21:45:39.889+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has started executing the build.
+2021-10-29T21:45:39.889+0700 [INFO] [org.gradle.launcher.daemon.server.exec.ForwardClientInput] The daemon will no longer process any standard input.
+2021-10-29T21:45:39.889+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=a515dad0-aaa9-48e1-bcee-1714eab19108,javaHome=/Applications/Android Studio.app/Contents/jre/Contents/Home,daemonRegistryDir=/Users/hcn/Documents/Instagram_Android-master/daemon,pid=11869,idleTimeout=10800000,priority=NORMAL,daemonOpts=--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.base/java.lang=ALL-UNNAMED,--add-opens,java.base/java.lang.invoke=ALL-UNNAMED,--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.base/java.nio.charset=ALL-UNNAMED,--add-opens,java.base/java.net=ALL-UNNAMED,--add-opens,java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx1536m,-Dfile.encoding=UTF-8,-Duser.country=VN,-Duser.language=en,-Duser.variant]
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 8.0.
+Use '--warning-mode all' to show the individual deprecation warnings.
+See https://docs.gradle.org/7.0.2/userguide/command_line_interface.html#sec:command_line_warnings
+
+BUILD SUCCESSFUL in 350ms
+28 actionable tasks: 28 up-to-date
+2021-10-29T21:45:40.247+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has finished executing the build.
+2021-10-29T21:45:40.255+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: finished waiting for DaemonCommandExecution[command = Build{id=9d01a451-ddeb-4c4e-aed9-896fda735701, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:53683 to /127.0.0.1:53724]. Result org.gradle.launcher.daemon.server.DaemonStateCoordinator@44f274b3 with state Busy
+2021-10-29T21:45:40.255+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: completed DaemonCommandExecution[command = Build{id=9d01a451-ddeb-4c4e-aed9-896fda735701, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:53683 to /127.0.0.1:53724]
+2021-10-29T21:45:40.255+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2021-10-29T21:45:40.255+0700 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as idle, address: [086379b6-4fa5-46cf-8c62-779930dc4504 port:53683, addresses:[localhost/127.0.0.1]]
+2021-10-29T21:45:40.255+0700 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [086379b6-4fa5-46cf-8c62-779930dc4504 port:53683, addresses:[localhost/127.0.0.1]]
+2021-10-29T21:45:40.256+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2021-10-29T21:45:40.256+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:45:40.256+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:45:40.256+0700 [DEBUG] [org.gradle.launcher.daemon.server.exec.ReturnResult] Daemon is dispatching the build result: Success[value=org.gradle.launcher.exec.BuildActionResult@7ada79d5]
+2021-10-29T21:45:40.256+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 18: dispatching Success[value=org.gradle.launcher.exec.BuildActionResult@7ada79d5]
+2021-10-29T21:45:40.256+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2021-10-29T21:45:40.257+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Finishing executing command: Build{id=9d01a451-ddeb-4c4e-aed9-896fda735701, currentDir=/Users/hcn/Documents/NhanHC/chatapp_android-main}
+2021-10-29T21:45:40.257+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 162: received class org.gradle.launcher.daemon.protocol.Finished
+2021-10-29T21:45:40.257+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 162: Received non-IO message from client: org.gradle.launcher.daemon.protocol.Finished@61230f7e
+2021-10-29T21:45:40.257+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.SocketConnection] Discarding EOFException: java.io.EOFException
+2021-10-29T21:45:40.257+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 162: received null
+2021-10-29T21:45:40.257+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 162: Received end-of-input from client.
+2021-10-29T21:45:40.257+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received finished message: org.gradle.launcher.daemon.protocol.Finished@61230f7e
+2021-10-29T21:45:40.257+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 18: stopping connection
+2021-10-29T21:45:40.258+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 18: stopping connection
+2021-10-29T21:45:41.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:45:41.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:45:41.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:45:41.176+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:45:41.176+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:45:41.176+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:45:41.399+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/debug/R.jar
+2021-10-29T21:45:41.423+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/dex/debug/mergeProjectDexDebug/12/classes.dex
+2021-10-29T21:45:41.425+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/dex/debug/mergeProjectDexDebug/2/classes.dex
+2021-10-29T21:45:41.491+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/dex/debug/mergeProjectDexDebug/9/classes.dex
+2021-10-29T21:45:41.491+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/legacy_multidex_aapt_derived_proguard_rules/debug/manifest_keep.txt
+2021-10-29T21:45:41.491+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/packaged_manifests/debug/AndroidManifest.xml
+2021-10-29T21:45:41.491+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/packaged_manifests/debug/output-metadata.json
+2021-10-29T21:45:41.491+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/processed_res/debug/out/output-metadata.json
+2021-10-29T21:45:41.491+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/processed_res/debug/out/resources-debug.ap_
+2021-10-29T21:45:41.496+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/384d37177133c4c279d344a6df1b4ea4f084886a5a1ca45f2864aefcf3af449a_0.jar
+2021-10-29T21:45:41.496+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/384d37177133c4c279d344a6df1b4ea4f084886a5a1ca45f2864aefcf3af449a_1.jar
+2021-10-29T21:45:41.496+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/384d37177133c4c279d344a6df1b4ea4f084886a5a1ca45f2864aefcf3af449a_2.jar
+2021-10-29T21:45:41.496+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/384d37177133c4c279d344a6df1b4ea4f084886a5a1ca45f2864aefcf3af449a_3.jar
+2021-10-29T21:45:41.507+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Adapter/MessageAdapter$ViewHolder.dex
+2021-10-29T21:45:41.508+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Adapter/MessageAdapter.dex
+2021-10-29T21:45:41.508+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Adapter/UserAdapter$1.dex
+2021-10-29T21:45:41.508+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Adapter/UserAdapter$2.dex
+2021-10-29T21:45:41.508+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Adapter/UserAdapter$ViewHolder.dex
+2021-10-29T21:45:41.508+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Adapter/UserAdapter.dex
+2021-10-29T21:45:41.508+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/BuildConfig.dex
+2021-10-29T21:45:41.508+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Fragments/APIService.dex
+2021-10-29T21:45:41.509+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Fragments/ChatsFragment$1.dex
+2021-10-29T21:45:41.509+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Fragments/ChatsFragment$2.dex
+2021-10-29T21:45:41.541+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Fragments/ChatsFragment.dex
+2021-10-29T21:45:41.541+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Fragments/ProfileFragment$1.dex
+2021-10-29T21:45:41.541+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Fragments/ProfileFragment$2.dex
+2021-10-29T21:45:41.541+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Fragments/ProfileFragment$3.dex
+2021-10-29T21:45:41.541+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Fragments/ProfileFragment$4.dex
+2021-10-29T21:45:41.541+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Fragments/ProfileFragment$5.dex
+2021-10-29T21:45:41.541+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Fragments/ProfileFragment.dex
+2021-10-29T21:45:41.541+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Fragments/UsersFragment$1.dex
+2021-10-29T21:45:41.541+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Fragments/UsersFragment$2.dex
+2021-10-29T21:45:41.544+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Fragments/UsersFragment$3.dex
+2021-10-29T21:45:41.545+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Fragments/UsersFragment.dex
+2021-10-29T21:45:41.545+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/LoginActivity$1.dex
+2021-10-29T21:45:41.545+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/LoginActivity$2$1.dex
+2021-10-29T21:45:41.553+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/LoginActivity$2.dex
+2021-10-29T21:45:41.553+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/LoginActivity.dex
+2021-10-29T21:45:41.553+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/MainActivity$1.dex
+2021-10-29T21:45:41.553+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/MainActivity$2.dex
+2021-10-29T21:45:41.553+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/MainActivity$ViewPagerAdapter.dex
+2021-10-29T21:45:41.553+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/MainActivity.dex
+2021-10-29T21:45:41.553+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/MessageActivity$1.dex
+2021-10-29T21:45:41.553+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/MessageActivity$2.dex
+2021-10-29T21:45:41.554+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/MessageActivity$3.dex
+2021-10-29T21:45:41.556+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/MessageActivity$4.dex
+2021-10-29T21:45:41.556+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/MessageActivity$5.dex
+2021-10-29T21:45:41.557+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/MessageActivity$6.dex
+2021-10-29T21:45:41.566+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/MessageActivity$7$1.dex
+2021-10-29T21:45:41.566+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/MessageActivity$7.dex
+2021-10-29T21:45:41.566+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/MessageActivity$8.dex
+2021-10-29T21:45:41.566+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/MessageActivity.dex
+2021-10-29T21:45:41.566+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Model/Chat.dex
+2021-10-29T21:45:41.566+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Model/Chatlist.dex
+2021-10-29T21:45:41.566+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Model/User.dex
+2021-10-29T21:45:41.566+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Notifications/Client.dex
+2021-10-29T21:45:41.567+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Notifications/Data.dex
+2021-10-29T21:45:41.569+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Notifications/MyFirebaseIdService.dex
+2021-10-29T21:45:41.578+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Notifications/MyFirebaseMessaging.dex
+2021-10-29T21:45:41.579+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Notifications/MyResponse.dex
+2021-10-29T21:45:41.579+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Notifications/OreoNotification.dex
+2021-10-29T21:45:41.579+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Notifications/Sender.dex
+2021-10-29T21:45:41.579+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/Notifications/Token.dex
+2021-10-29T21:45:41.579+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/RegisterActivity$1.dex
+2021-10-29T21:45:41.580+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/RegisterActivity$2$1.dex
+2021-10-29T21:45:41.580+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/RegisterActivity$2.dex
+2021-10-29T21:45:41.592+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/RegisterActivity.dex
+2021-10-29T21:45:41.593+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/ResetPasswordActivity$1$1.dex
+2021-10-29T21:45:41.593+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/ResetPasswordActivity$1.dex
+2021-10-29T21:45:41.593+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/ResetPasswordActivity.dex
+2021-10-29T21:45:41.593+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/StartActivity$1.dex
+2021-10-29T21:45:41.679+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/StartActivity$2.dex
+2021-10-29T21:45:41.679+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/project_dex_archive/debug/out/fpt/edu/chatapp/StartActivity.dex
+2021-10-29T21:45:41.680+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/runtime_symbol_list/debug/R.txt
+2021-10-29T21:45:41.680+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/signing_config_versions/debug/signing-config-versions.json
+2021-10-29T21:45:41.680+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/stable_resource_ids_file/debug/stableIds.txt
+2021-10-29T21:45:41.680+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/symbol_list_with_package_name/debug/package-aware-r.txt
+2021-10-29T21:45:42.603+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/dex/debug/mergeExtDexDebug/classes.dex
+2021-10-29T21:45:42.603+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/dex/debug/mergeProjectDexDebug/0/classes.dex
+2021-10-29T21:45:42.603+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/dex/debug/mergeProjectDexDebug/1/classes.dex
+2021-10-29T21:45:42.603+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/intermediates/dex/debug/mergeProjectDexDebug/7/classes.dex
+2021-10-29T21:45:42.603+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/outputs/apk/debug/app-debug.apk
+2021-10-29T21:45:42.603+0700 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Handling VFS change MODIFIED /Users/hcn/Documents/NhanHC/chatapp_android-main/app/build/outputs/apk/debug/output-metadata.json
+2021-10-29T21:45:51.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:45:51.176+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:45:51.176+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:45:51.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:45:51.178+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:45:51.178+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:45:51.179+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:45:51.179+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:45:51.180+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:46:01.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:46:01.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:46:01.176+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:46:01.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:46:01.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:46:01.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:46:01.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:46:01.178+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:46:01.178+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:46:11.172+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:46:11.173+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:46:11.174+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:46:11.176+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:46:11.176+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:46:11.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:46:11.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:46:11.178+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:46:11.178+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:46:21.174+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:46:21.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:46:21.176+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:46:21.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:46:21.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:46:21.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:46:21.178+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:46:21.178+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:46:21.179+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:46:31.174+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:46:31.174+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:46:31.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:46:31.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:46:31.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:46:31.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:46:31.176+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:46:31.176+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:46:31.176+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:46:41.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:46:41.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:46:41.176+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:46:41.176+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:46:41.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:46:41.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:46:41.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:46:41.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:46:41.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:46:51.174+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:46:51.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:46:51.176+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:46:51.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:46:51.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:46:51.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:46:51.178+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:46:51.178+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:46:51.179+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:47:01.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:47:01.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:47:01.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:47:01.176+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:47:01.176+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:47:01.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:47:01.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:47:01.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:47:01.178+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:47:11.172+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:47:11.172+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:47:11.172+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:47:11.173+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:47:11.173+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:47:11.173+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:47:11.173+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:47:11.173+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:47:11.173+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:47:21.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:47:21.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:47:21.176+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:47:21.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:47:21.178+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:47:21.179+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:47:21.179+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:47:21.180+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:47:21.180+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:47:31.174+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:47:31.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:47:31.175+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:47:31.176+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:47:31.176+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:47:31.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:47:31.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2021-10-29T21:47:31.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:47:31.177+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:47:38.418+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Accepted connection from /127.0.0.1:53808 to /127.0.0.1:53683.
+2021-10-29T21:47:38.426+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 194: received class org.gradle.launcher.daemon.protocol.StopWhenIdle
+2021-10-29T21:47:38.426+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 194: Received non-IO message from client: StopWhenIdle[id=966e2691-569d-476d-9cf3-a1e01007ff93]
+2021-10-29T21:47:38.428+0700 [INFO] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received command: StopWhenIdle[id=966e2691-569d-476d-9cf3-a1e01007ff93].
+2021-10-29T21:47:38.428+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Starting executing command: StopWhenIdle[id=966e2691-569d-476d-9cf3-a1e01007ff93] with connection: socket connection from /127.0.0.1:53683 to /127.0.0.1:53808.
+2021-10-29T21:47:38.431+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Storing daemon stop event: stop command received
+2021-10-29T21:47:38.432+0700 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Storing daemon stop event with timestamp 1635518858432
+2021-10-29T21:47:38.433+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2021-10-29T21:47:38.434+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] The file lock is held by a different Gradle process (pid: 11814, lockId: -1950332600619527039). Pinged owner at port 57803
+2021-10-29T21:47:38.536+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:47:38.537+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:47:38.537+0700 [LIFECYCLE] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Daemon will be stopped at the end of the build stop command received
+2021-10-29T21:47:38.537+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Marking daemon stopped due to stop command received. The daemon is running a build: false
+2021-10-29T21:47:38.537+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 193: dispatching Success[value=null]
+2021-10-29T21:47:38.537+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon has stopped.
+2021-10-29T21:47:38.537+0700 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] stop() called on daemon
+2021-10-29T21:47:38.537+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Finishing executing command: StopWhenIdle[id=966e2691-569d-476d-9cf3-a1e01007ff93]
+2021-10-29T21:47:38.538+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 194: received class org.gradle.launcher.daemon.protocol.Finished
+2021-10-29T21:47:38.538+0700 [INFO] [org.gradle.launcher.daemon.server.Daemon] Stop requested. Daemon is removing its presence from the registry...
+2021-10-29T21:47:38.538+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 194: Received non-IO message from client: org.gradle.launcher.daemon.protocol.Finished@7bea998a
+2021-10-29T21:47:38.538+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received finished message: org.gradle.launcher.daemon.protocol.Finished@7bea998a
+2021-10-29T21:47:38.538+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 193: stopping connection
+2021-10-29T21:47:38.538+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Removing our presence to clients, eg. removing this address from the registry: [086379b6-4fa5-46cf-8c62-779930dc4504 port:53683, addresses:[localhost/127.0.0.1]]
+2021-10-29T21:47:38.538+0700 [DEBUG] [org.gradle.internal.remote.internal.inet.SocketConnection] Discarding EOFException: java.io.EOFException
+2021-10-29T21:47:38.539+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 194: received null
+2021-10-29T21:47:38.538+0700 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Removing daemon address: [086379b6-4fa5-46cf-8c62-779930dc4504 port:53683, addresses:[localhost/127.0.0.1]]
+2021-10-29T21:47:38.539+0700 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 194: Received end-of-input from client.
+2021-10-29T21:47:38.539+0700 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 193: stopping connection
+2021-10-29T21:47:38.539+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2021-10-29T21:47:38.540+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:47:38.540+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2021-10-29T21:47:38.540+0700 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Address removed from registry.
+2021-10-29T21:47:38.543+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for jars (/Users/hcn/Documents/Instagram_Android-master/caches/jars-8)
+2021-10-29T21:47:38.543+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on jars (/Users/hcn/Documents/Instagram_Android-master/caches/jars-8).
+2021-10-29T21:47:38.545+0700 [DEBUG] [org.gradle.cache.internal.DefaultPersistentDirectoryStore] jars (/Users/hcn/Documents/Instagram_Android-master/caches/jars-8) has last been fully cleaned up 0 hours ago
+2021-10-29T21:47:38.554+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for file content cache (/Users/hcn/Documents/Instagram_Android-master/caches/7.0.2/fileContent)
+2021-10-29T21:47:38.554+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on file content cache (/Users/hcn/Documents/Instagram_Android-master/caches/7.0.2/fileContent).
+2021-10-29T21:47:38.555+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for Java compile cache (/Users/hcn/Documents/Instagram_Android-master/caches/7.0.2/javaCompile)
+2021-10-29T21:47:38.555+0700 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache jarAnalysis.bin (/Users/hcn/Documents/Instagram_Android-master/caches/7.0.2/javaCompile/jarAnalysis.bin)
+2021-10-29T21:47:38.555+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on Java compile cache (/Users/hcn/Documents/Instagram_Android-master/caches/7.0.2/javaCompile).
+2021-10-29T21:47:38.558+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for Artifact transforms cache (/Users/hcn/Documents/Instagram_Android-master/caches/transforms-3)
+2021-10-29T21:47:38.558+0700 [DEBUG] [org.gradle.internal.watch.registry.impl.DefaultFileWatcherRegistry] Finished listening to file system change events
+2021-10-29T21:47:38.558+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on Artifact transforms cache (/Users/hcn/Documents/Instagram_Android-master/caches/transforms-3).
+2021-10-29T21:47:38.559+0700 [DEBUG] [org.gradle.cache.internal.DefaultPersistentDirectoryStore] Artifact transforms cache (/Users/hcn/Documents/Instagram_Android-master/caches/transforms-3) has last been fully cleaned up 0 hours ago
+2021-10-29T21:47:38.559+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for artifact cache (/Users/hcn/Documents/Instagram_Android-master/caches/modules-2)
+2021-10-29T21:47:38.559+0700 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache module-metadata.bin (/Users/hcn/Documents/Instagram_Android-master/caches/modules-2/metadata-2.97/module-metadata.bin)
+2021-10-29T21:47:38.559+0700 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache module-artifact.bin (/Users/hcn/Documents/Instagram_Android-master/caches/modules-2/metadata-2.97/module-artifact.bin)
+2021-10-29T21:47:38.559+0700 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache module-artifacts.bin (/Users/hcn/Documents/Instagram_Android-master/caches/modules-2/metadata-2.97/module-artifacts.bin)
+2021-10-29T21:47:38.560+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on artifact cache (/Users/hcn/Documents/Instagram_Android-master/caches/modules-2).
+2021-10-29T21:47:38.560+0700 [DEBUG] [org.gradle.cache.internal.DefaultPersistentDirectoryStore] artifact cache (/Users/hcn/Documents/Instagram_Android-master/caches/modules-2) has last been fully cleaned up 0 hours ago
+2021-10-29T21:47:38.560+0700 [DEBUG] [org.gradle.cache.internal.DefaultCacheAccess] Cache Generated Gradle JARs cache (/Users/hcn/Documents/Instagram_Android-master/caches/7.0.2/generated-gradle-jars) was closed 0 times.
+2021-10-29T21:47:38.560+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for journal cache (/Users/hcn/Documents/Instagram_Android-master/caches/journal-1)
+2021-10-29T21:47:38.561+0700 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache file-access.bin (/Users/hcn/Documents/Instagram_Android-master/caches/journal-1/file-access.bin)
+2021-10-29T21:47:38.561+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on journal cache (/Users/hcn/Documents/Instagram_Android-master/caches/journal-1).
+2021-10-29T21:47:38.562+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for file hash cache (/Users/hcn/Documents/Instagram_Android-master/caches/7.0.2/fileHashes)
+2021-10-29T21:47:38.563+0700 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache fileHashes.bin (/Users/hcn/Documents/Instagram_Android-master/caches/7.0.2/fileHashes/fileHashes.bin)
+2021-10-29T21:47:38.563+0700 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache resourceHashesCache.bin (/Users/hcn/Documents/Instagram_Android-master/caches/7.0.2/fileHashes/resourceHashesCache.bin)
+2021-10-29T21:47:38.563+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on file hash cache (/Users/hcn/Documents/Instagram_Android-master/caches/7.0.2/fileHashes).
+2021-10-29T21:47:38.564+0700 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for execution history cache (/Users/hcn/Documents/Instagram_Android-master/caches/7.0.2/executionHistory)
+2021-10-29T21:47:38.564+0700 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache executionHistory.bin (/Users/hcn/Documents/Instagram_Android-master/caches/7.0.2/executionHistory/executionHistory.bin)
+2021-10-29T21:47:38.565+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on execution history cache (/Users/hcn/Documents/Instagram_Android-master/caches/7.0.2/executionHistory).
+Daemon vm is shutting down... The daemon has exited normally or was terminated in response to a user interrupt.
+2021-10-29T21:47:38.567+0700 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Removing daemon address: [086379b6-4fa5-46cf-8c62-779930dc4504 port:53683, addresses:[localhost/127.0.0.1]]
+2021-10-29T21:47:38.568+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2021-10-29T21:47:38.568+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2021-10-29T21:47:38.568+0700 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.

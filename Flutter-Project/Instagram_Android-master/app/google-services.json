@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "511050470219",
+    "project_id": "blogapp-68c6c",
+    "storage_bucket": "blogapp-68c6c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:511050470219:android:70907614a4cc0754ef0ece",
+        "android_client_info": {
+          "package_name": "com.example.sabin.projectkcal"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "511050470219-4uhjhn7gf0mu3b74igo3smmam08037mp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHDspKUU1RN0lOZl9r7GizlneNgLt2eIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "511050470219-4uhjhn7gf0mu3b74igo3smmam08037mp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
